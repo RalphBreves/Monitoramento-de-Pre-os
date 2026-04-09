@@ -1,0 +1,12 @@
+{
+  "name": "monitoramento-de-precos-collector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node collector.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.7.0"
+  }
+}
